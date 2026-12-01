@@ -52,15 +52,26 @@ This sample demonstrates how to configure email notifications and reminder notif
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the directory containing `EmailScheduler.csproj`.
+3. Navigate to the directory containing `.csproj` file.
+4. Configure valid email credentials in:
 
-```bash
-dotnet restore
-dotnet run
-```
+   `appsettings.json`
 
-4. Configure email credentials in `appsettings.json` and add resource email in `Pages/Index.razor` file before launching the application.
+5. Configure resource email information in:
 
+   `Pages/Index.razor`
+6. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+7. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+8. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Project Structure
 
